@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "email": "tulajdonos@animeheaven.hu",
+    "felhasznalonev": "Tulaj",
+    "jelszoHash": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "salt": "$2a$10$N9qo8uLOickgx2ZMRZoMye",
+    "profilkep": "/profiles/tulaj.jpg",
+    "jogosultsag": 5
+  },
+  {
+    "id": 2,
+    "email": "admin@animeheaven.hu",
+    "felhasznalonev": "Admin",
+    "jelszoHash": "$2a$10$abcdefghijklmnopqrstuvwxyz1234567890ABCDEFGHIJKLMNOPQ",
+    "salt": "$2a$10$abcdefghijklmnopqrs",
+    "profilkep": "/profiles/admin.jpg",
+    "jogosultsag": 4
+  },
+  {
+    "id": 3,
+    "email": "foszerkeszto@animeheaven.hu",
+    "felhasznalonev": "FőSzerkesztő",
+    "jelszoHash": "$2a$10$xyz123abc456def789ghi012jkl345mno678pqr901stu234vwx567",
+    "salt": "$2a$10$xyz123abc456def789g",
+    "profilkep": "/profiles/chief-editor.jpg",
+    "jogosultsag": 3
+  },
+  {
+    "id": 4,
+    "email": "szerkeszto1@animeheaven.hu",
+    "felhasznalonev": "Szerkesztő_Akira",
+    "jelszoHash": "$2a$10$pqr901stu234vwx567yzA012BCD345EFG678HIJ901KLM234NOP567",
+    "salt": "$2a$10$pqr901stu234vwx567y",
+    "profilkep": "/profiles/editor1.jpg",
+    "jogosultsag": 2
+  },
+  {
+    "id": 5,
+    "email": "szerkeszto2@animeheaven.hu",
+    "felhasznalonev": "Szerkesztő_Rei",
+    "jelszoHash": "$2a$10$QRS345TUV678WXY901ZAB234CDE567FGH890IJK123LMN456OPQ789",
+    "salt": "$2a$10$QRS345TUV678WXY901Z",
+    "profilkep": "/profiles/editor2.jpg",
+    "jogosultsag": 2
+  },
+  {
+    "id": 6,
+    "email": "felhasznalo1@gmail.com",
+    "felhasznalonev": "AnimeFan2024",
+    "jelszoHash": "$2a$10$STU678VWX901YZA234BCD567EFG890HIJ123KLM456NOP789QRS012",
+    "salt": "$2a$10$STU678VWX901YZA234B",
+    "profilkep": "/profiles/user1.jpg",
+    "jogosultsag": 1
+  },
+  {
+    "id": 7,
+    "email": "felhasznalo2@gmail.com",
+    "felhasznalonev": "OtakuMaster",
+    "jelszoHash": "$2a$10$TUV890WXY123ZAB456CDE789FGH012IJK345LMN678OPQ901RST234",
+    "salt": "$2a$10$TUV890WXY123ZAB456C",
+    "profilkep": "/profiles/user2.jpg",
+    "jogosultsag": 1
+  },
+  {
+    "id": 8,
+    "email": "felhasznalo3@gmail.com",
+    "felhasznalonev": "MangaReader",
+    "jelszoHash": "$2a$10$UVW012XYZ345ABC678DEF901GHI234JKL567MNO890PQR123STU456",
+    "salt": "$2a$10$UVW012XYZ345ABC678D",
+    "profilkep": "/profiles/user3.jpg",
+    "jogosultsag": 1
+  },
+  {
+    "id": 9,
+    "email": "inaktiv@example.com",
+    "felhasznalonev": "InaktívUser",
+    "jelszoHash": "$2a$10$VWX234YZA567BCD890EFG123HIJ456KLM789NOP012QRS345TUV678",
+    "salt": "$2a$10$VWX234YZA567BCD890E",
+    "profilkep": null,
+    "jogosultsag": 0
+  },
+  {
+    "id": 10,
+    "email": "tesztuser@animeheaven.hu",
+    "felhasznalonev": "TesztUser",
+    "jelszoHash": "$2a$10$WXY456ZAB789CDE012FGH345IJK678LMN901OPQ234RST567UVW890",
+    "salt": "$2a$10$WXY456ZAB789CDE012F",
+    "profilkep": "/profiles/test.jpg",
+    "jogosultsag": 1
+  }
+]
